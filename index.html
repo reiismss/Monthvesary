@@ -559,15 +559,15 @@ function createTree() {
 
   // GRID RAPAT: daun tidak hanya satu titik.
 
-  for (let y = 55; y <= 300; y += 4) {
+  for (let y = 45; y <= 390; y += 3) {
 
-    for (let x = 55; x <= 345; x += 4) {
+    for (let x = 45; x <= 400; x += 3) {
 
       if (insideHeart(x, y)) {
 
         points.push({
-          x: x + (Math.random() - 0.5) * 3,
-          y: y + (Math.random() - 0.5) * 3
+          x: x + (Math.random() - 0.5) * 2,
+          y: y + (Math.random() - 0.5) * 2
         });
 
       }
@@ -578,10 +578,10 @@ function createTree() {
 
   // Tambahan daun agar kanopi lebih padat.
 
-  for (let i = 0; i < 500; i++) {
+  for (let i = 0; i < 1200; i++) {
 
-    const x = 65 + Math.random() * 270;
-    const y = 55 + Math.random() * 245;
+    const x = 55 + Math.random() * 290;
+    const y = 45 + Math.random() * 260;
 
     if (insideHeart(x, y)) {
       points.push({x, y});
@@ -591,10 +591,10 @@ function createTree() {
 
   // DAUN TAMBAHAN DI BAGIAN TENGAH
   // Agar batang lebih tertutup.
-  for (let i = 0; i < 180; i++) {
+  for (let i = 0; i < 450; i++) {
 
-    const x = 145 + Math.random() * 110;
-    const y = 205 + Math.random() * 105;
+    const x = 125 + Math.random() * 150;
+    const y = 190 + Math.random() * 130;
 
     points.push({ x, y });
 
@@ -610,14 +610,14 @@ function createTree() {
         Math.floor(Math.random() * leafColors.length)
       ];
 
-    const size = 0.55 + Math.random() * 0.25;
-    const angle = Math.random() * 60 - 30;
+    const size = 0.72 + Math.random() * 0.18;
+    const angle = Math.random() * 70 - 35;
 
     const leaf = makeLeaf(
       point.x,
       point.y,
       color,
-      index * 0.0008,
+      index * 0.00035,
       size,
       angle
     );
