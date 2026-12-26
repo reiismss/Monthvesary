@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>for you</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#fff0f5;color:#8d4966;font-family:Georgia,serif}
+.page{min-height:100vh;background:linear-gradient(160deg,#fff8fb 0%,#ffe4ee 55%,#ffd8e8 100%);overflow:hidden}
+.topline{height:9px;background:linear-gradient(90deg,#ffb5d0,#f46b9c,#ffd0e1)}
+header{text-align:center;padding:26px 14px 4px}
+header .eyebrow{font:10px Arial;letter-spacing:4px;color:#c77a98}
+header h1{font-size:clamp(21px,5vw,30px);font-weight:normal;letter-spacing:2px;color:#c64e82;margin:9px 0 4px}
+header p{font:11px Arial;letter-spacing:2px;color:#c17a98}
+.scene{height:390px;max-width:620px;margin:auto;position:relative;display:grid;place-items:center}
+.tree-svg{width:min(95vw,520px);height:360px;overflow:visible}
+.trunk{stroke:#956044;stroke-width:9;stroke-linecap:round;fill:none;stroke-dasharray:400;stroke-dashoffset:400;animation:grow 2s ease-out .2s forwards}
+.branch{stroke:#956044;stroke-width:5;stroke-linecap:round;fill:none;stroke-dasharray:130;stroke-dashoffset:130;animation:grow 1.4s ease-out 1.3s forwards}
+@keyframes grow{to{stroke-dashoffset:0}}
+.leaf{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .65s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes pop{0%{opacity:0;transform:scale(.1) rotate(-25deg)}75%{opacity:1;transform:scale(1.15) rotate(8deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+.heartfloat{position:absolute;top:18px;left:50%;transform:translateX(-50%);font:13px Arial;letter-spacing:1px;color:#b75d83;background:#fff9fcbd;border:1px solid #f6cada;border-radius:30px;padding:10px 16px}
+.counter{width:min(88%,500px);margin:-8px auto 28px;padding:17px 12px;text-align:center;border:1px solid #f3c1d4;background:#fff9fcbd;border-radius:16px;box-shadow:0 8px 25px #ce73951c}
+.label{font:10px Arial;letter-spacing:3px;color:#bd7894}
+#time{font-size:clamp(24px,6vw,34px);color:#c64e82;margin:9px 0 4px}
+#since{font:11px Arial;color:#b17a91}
+.letter{width:min(90%,700px);margin:0 auto 35px;background:#fffafd;border:1px solid #f3c3d6;border-radius:15px;box-shadow:0 10px 30px #c8759826;padding:22px;display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:center}
+.letter h2{font-size:23px;font-weight:normal;color:#c64e82;margin:0 0 12px}
+.letter p{font-size:14px;line-height:1.8;margin:0;white-space:pre-line}
+.sign{margin-top:15px;color:#c15d88;font-style:italic}
+.polaroids{display:flex;align-items:center;justify-content:center;gap:8px}
+.photo{width:82px;height:112px;background:#fff;border:1px solid #efc4d5;padding:6px 6px 18px;box-shadow:0 4px 12px #9f5a7625;font-size:33px;display:grid;place-items:center;position:relative}
+.photo:nth-child(1){transform:rotate(-8deg)}.photo:nth-child(2){transform:translateY(-8px) rotate(2deg)}.photo:nth-child(3){transform:rotate(8deg)}
+.photo small{position:absolute;bottom:4px;font:9px Arial;color:#ba7893}
+footer{text-align:center;padding:0 12px 28px;font:10px Arial;letter-spacing:2px;color:#bf8199}
+@media(max-width:560px){.scene{height:335px}.tree-svg{height:320px}.letter{grid-template-columns:1fr}.polaroids{order:-1}.photo{width:75px;height:100px}}
+</style>
+</head>
+<body>
+<div class="page"><div class="topline"></div>
+<header><div class="eyebrow">A LITTLE GIFT FOR YOU</div><h1>HAPPY 1ST MONTHVERSARY</h1><p>ONE MONTH DOWN, MORE MEMORIES TO GO ♡</p></header>
+<section class="scene">
+<div class="heartfloat">♡ you & me ♡</div>
+<svg class="tree-svg" viewBox="0 0 520 360" role="img" aria-label="A tree with a heart-shaped canopy of colorful hearts">
+<path class="trunk" d="M260 340 C258 290 263 252 260 210 C258 178 258 151 260 122"/>
+<path class="branch" d="M260 225 C226 198 203 177 178 145 M260 204 C292 178 319 153 342 119 M260 260 C225 246 205 226 190 205 M260 245 C295 224 317 202 332 178"/>
+<g id="leaves"></g></svg>
+</section>
+<section class="counter"><div class="label">OUR LITTLE COUNTDOWN</div><div id="time">1 MONTH ♡</div><div id="since">Since 27 November 2026</div></section>
+<section class="letter">
+<div><h2>For you, my favorite person ♡</h2>
+<p>Happy first monthversary!
+
+Thank you for making ordinary days feel a little more special. One month may be just the beginning, but every little moment with you means a lot to me.
+
+I hope we get to make many more memories, laugh at silly things, and keep choosing each other through every new month.
+
+Here's to our first of many. I’m happy it’s you. ♡</p>
+<div class="sign">With love, always ♡</div></div>
+<div class="polaroids"><div class="photo">🐻<small>you</small></div><div class="photo">♡<small>me</small></div><div class="photo">🌷<small>us</small></div></div>
+</section><footer>MADE FOR YOU • 27.11.2026</footer></div>
+<script>
+const group=document.getElementById('leaves');
+const colors=['#f34f9b','#ff83b6','#e83d8c','#ffb2cf','#d94c9d','#ffcfdf','#f6a0c5'];
+// Heart-shaped canopy made from small heart leaves.
+const pts=[];
+for(let i=0;i<145;i++){
+ const t=Math.random()*Math.PI*2, r=Math.sqrt(Math.random());
+ const x=16*Math.pow(Math.sin(t),3)*r;
+ const y=-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))*r;
+ pts.push({x:260+x*6.4,y:125+y*5.4});
+}
+pts.forEach((p,i)=>{
+ const h=document.createElementNS('http://www.w3.org/2000/svg','text');
+ h.setAttribute('x',p.x);h.setAttribute('y',p.y);h.setAttribute('text-anchor','middle');
+ h.setAttribute('font-size',10+Math.random()*8);h.setAttribute('fill',colors[i%colors.length]);
+ h.setAttribute('class','leaf');h.style.animationDelay=(2.1+i*.012)+'s';h.textContent='♥';group.appendChild(h);
+});
+const start=new Date(2026,10,27,0,0,0);
+function tick(){
+ const now=new Date();let months=(now.getFullYear()-start.getFullYear())*12+now.getMonth()-start.getMonth();
+ const anniversary=new Date(start.getFullYear(),start.getMonth()+months,start.getDate());
+ if(now<anniversary)months--;
+ const last=new Date(start.getFullYear(),start.getMonth()+Math.max(0,months),start.getDate());
+ const days=Math.max(0,Math.floor((now-last)/86400000));
+ document.getElementById('time').textContent=months>=1?months+' MONTH'+(months===1?'':'S')+' ♡':days+' DAYS ♡';
+ document.getElementById('since').textContent='Since 27 November 2026';
+}
+tick();setInterval(tick,60000);
+</script>
+</body></html>
