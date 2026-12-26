@@ -2,91 +2,1493 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>for you</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our First Monthversary ♥</title>
+
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:#fff0f5;color:#8d4966;font-family:Georgia,serif}
-.page{min-height:100vh;background:linear-gradient(160deg,#fff8fb 0%,#ffe4ee 55%,#ffd8e8 100%);overflow:hidden}
-.topline{height:9px;background:linear-gradient(90deg,#ffb5d0,#f46b9c,#ffd0e1)}
-header{text-align:center;padding:26px 14px 4px}
-header .eyebrow{font:10px Arial;letter-spacing:4px;color:#c77a98}
-header h1{font-size:clamp(21px,5vw,30px);font-weight:normal;letter-spacing:2px;color:#c64e82;margin:9px 0 4px}
-header p{font:11px Arial;letter-spacing:2px;color:#c17a98}
-.scene{height:390px;max-width:620px;margin:auto;position:relative;display:grid;place-items:center}
-.tree-svg{width:min(95vw,520px);height:360px;overflow:visible}
-.trunk{stroke:#956044;stroke-width:9;stroke-linecap:round;fill:none;stroke-dasharray:400;stroke-dashoffset:400;animation:grow 2s ease-out .2s forwards}
-.branch{stroke:#956044;stroke-width:5;stroke-linecap:round;fill:none;stroke-dasharray:130;stroke-dashoffset:130;animation:grow 1.4s ease-out 1.3s forwards}
-@keyframes grow{to{stroke-dashoffset:0}}
-.leaf{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .65s cubic-bezier(.2,.8,.2,1) forwards}
-@keyframes pop{0%{opacity:0;transform:scale(.1) rotate(-25deg)}75%{opacity:1;transform:scale(1.15) rotate(8deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
-.heartfloat{position:absolute;top:18px;left:50%;transform:translateX(-50%);font:13px Arial;letter-spacing:1px;color:#b75d83;background:#fff9fcbd;border:1px solid #f6cada;border-radius:30px;padding:10px 16px}
-.counter{width:min(88%,500px);margin:-8px auto 28px;padding:17px 12px;text-align:center;border:1px solid #f3c1d4;background:#fff9fcbd;border-radius:16px;box-shadow:0 8px 25px #ce73951c}
-.label{font:10px Arial;letter-spacing:3px;color:#bd7894}
-#time{font-size:clamp(24px,6vw,34px);color:#c64e82;margin:9px 0 4px}
-#since{font:11px Arial;color:#b17a91}
-.letter{width:min(90%,700px);margin:0 auto 35px;background:#fffafd;border:1px solid #f3c3d6;border-radius:15px;box-shadow:0 10px 30px #c8759826;padding:22px;display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:center}
-.letter h2{font-size:23px;font-weight:normal;color:#c64e82;margin:0 0 12px}
-.letter p{font-size:14px;line-height:1.8;margin:0;white-space:pre-line}
-.sign{margin-top:15px;color:#c15d88;font-style:italic}
-.polaroids{display:flex;align-items:center;justify-content:center;gap:8px}
-.photo{width:82px;height:112px;background:#fff;border:1px solid #efc4d5;padding:6px 6px 18px;box-shadow:0 4px 12px #9f5a7625;font-size:33px;display:grid;place-items:center;position:relative}
-.photo:nth-child(1){transform:rotate(-8deg)}.photo:nth-child(2){transform:translateY(-8px) rotate(2deg)}.photo:nth-child(3){transform:rotate(8deg)}
-.photo small{position:absolute;bottom:4px;font:9px Arial;color:#ba7893}
-footer{text-align:center;padding:0 12px 28px;font:10px Arial;letter-spacing:2px;color:#bf8199}
-@media(max-width:560px){.scene{height:335px}.tree-svg{height:320px}.letter{grid-template-columns:1fr}.polaroids{order:-1}.photo{width:75px;height:100px}}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  color: #985866;
+  overflow-x: hidden;
+  background: #ffe5df;
+}
+
+.screen {
+  min-height: 100svh;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    radial-gradient(circle at 15% 15%, #fff5ec, transparent 40%),
+    radial-gradient(circle at 85% 85%, #ffc9c9, transparent 40%),
+    linear-gradient(145deg, #ffe5eb, #ffddc9, #fff0e5);
+}
+
+.hidden { display: none !important; }
+
+.subtitle {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #b97983;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: clamp(30px, 8vw, 45px);
+  color: #c65370;
+  margin-bottom: 12px;
+}
+
+p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 13px 27px;
+  margin-top: 23px;
+  background: linear-gradient(120deg, #ed8097, #e8a18e);
+  color: white;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px #d47b8940;
+}
+
+/* INTRO */
+
+.intro-heart {
+  font-size: 75px;
+  color: #e84e69;
+  margin: 25px;
+  animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.17); }
+}
+
+/* LOVE TREE */
+
+.tree-area {
+  width: min(96vw, 440px);
+  height: 390px;
+  margin: 10px auto 0;
+}
+
+#tree {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.tree-trunk {
+  fill: #956044;
+}
+
+.branches {
+  fill: none;
+  stroke: #956044;
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+
+/* IMPORTANT:
+   Animation only changes opacity.
+   SVG transform positions remain intact.
+*/
+
+.leaf {
+  opacity: 0;
+  animation: leafAppear .65s ease-out forwards;
+}
+
+@keyframes leafAppear {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.ground {
+  width: 85%;
+  height: 2px;
+  background: #c18c87;
+  margin: -5px auto 0;
+}
+
+/* ANNIVERSARY */
+
+.anniversary {
+  margin-top: 20px;
+  animation: fadeUp 1s ease;
+}
+
+.anniversary-heart {
+  font-size: 42px;
+  color: #e84e69;
+}
+
+.anniversary h2 {
+  color: #c65370;
+  font-size: 23px;
+  margin: 10px 0;
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.time-box {
+  min-width: 65px;
+  padding: 12px 8px;
+  background: #fff8f2;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #b96d7020;
+}
+
+.time-box strong {
+  display: block;
+  font-size: 22px;
+  color: #d35e72;
+}
+
+.time-box small {
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+/* LETTER */
+
+.letter-card {
+  width: min(100%, 390px);
+  background: #fff9f3;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px #b76c7133;
+  text-align: left;
+  margin-top: 20px;
+}
+
+.letter-card h2 {
+  text-align: center;
+  color: #c65370;
+  margin-bottom: 18px;
+}
+
+.letter-card p {
+  color: #885b65;
+  white-space: pre-line;
+  font-size: 14px;
+}
+
+.signature {
+  text-align: right;
+  margin-top: 20px;
+  color: #c65370;
+  font-style: italic;
+}
+
+/* MEMORIES */
+
+.memory-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+  width: min(100%, 390px);
+  margin-top: 25px;
+}
+
+.memory {
+  min-height: 120px;
+  border-radius: 16px;
+  background: #fff7f1;
+  box-shadow: 0 5px 15px #b96d7022;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  padding: 15px 8px;
+}
+
+.memory span { font-size: 32px; }
+
+.memory small {
+  margin-top: 9px;
+  color: #a55e68;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 11px;
+  color: #b47b7c;
+}
 </style>
 </head>
+
 <body>
-<div class="page"><div class="topline"></div>
-<header><div class="eyebrow">A LITTLE GIFT FOR YOU</div><h1>HAPPY 1ST MONTHVERSARY</h1><p>ONE MONTH DOWN, MORE MEMORIES TO GO ♡</p></header>
-<section class="scene">
-<div class="heartfloat">♡ you & me ♡</div>
-<svg class="tree-svg" viewBox="0 0 520 360" role="img" aria-label="A tree with a heart-shaped canopy of colorful hearts">
-<path class="trunk" d="M260 340 C258 290 263 252 260 210 C258 178 258 151 260 122"/>
-<path class="branch" d="M260 225 C226 198 203 177 178 145 M260 204 C292 178 319 153 342 119 M260 260 C225 246 205 226 190 205 M260 245 C295 224 317 202 332 178"/>
-<g id="leaves"></g></svg>
+
+<!-- PAGE 1: INTRO -->
+
+<section class="screen" id="intro">
+
+  <div class="subtitle">A LITTLE GIFT FOR YOU</div>
+
+  <div class="intro-heart">♥</div>
+
+  <h1>For You</h1>
+
+  <p>
+    Something special is growing,<br>
+    just like our little story.
+  </p>
+
+  <button onclick="startTree()">
+    Open Your Gift ♥
+  </button>
+
 </section>
-<section class="counter"><div class="label">OUR LITTLE COUNTDOWN</div><div id="time">1 MONTH ♡</div><div id="since">Since 27 November 2026</div></section>
-<section class="letter">
-<div><h2>For you, my favorite person ♡</h2>
-<p>Happy first monthversary!
 
-Thank you for making ordinary days feel a little more special. One month may be just the beginning, but every little moment with you means a lot to me.
 
-I hope we get to make many more memories, laugh at silly things, and keep choosing each other through every new month.
+<!-- PAGE 2: LOVE TREE -->
 
-Here's to our first of many. I’m happy it’s you. ♡</p>
-<div class="sign">With love, always ♡</div></div>
-<div class="polaroids"><div class="photo">🐻<small>you</small></div><div class="photo">♡<small>me</small></div><div class="photo">🌷<small>us</small></div></div>
-</section><footer>MADE FOR YOU • 27.11.2026</footer></div>
+<section class="screen hidden" id="treePage">
+
+  <div class="subtitle">GROWING WITH LOVE</div>
+
+  <h1>Our Little Tree</h1>
+
+  <p>Every little leaf holds a piece of our story.</p>
+
+  <div class="tree-area">
+
+    <svg id="tree"
+      viewBox="0 0 400 390"
+      xmlns="http://www.w3.org/2000/svg">
+
+      <!-- TRUNK: BEHIND ALL LEAVES -->
+
+      <g class="branches">
+        <path d="M200 355 Q195 300 200 260"/>
+        <path d="M198 310 L125 230"/>
+        <path d="M202 305 L275 225"/>
+        <path d="M197 285 L155 195"/>
+        <path d="M203 285 L245 195"/>
+        <path d="M198 330 L175 285"/>
+        <path d="M203 330 L230 280"/>
+      </g>
+
+      <path class="tree-trunk"
+        d="M184 390
+           Q195 325 190 275
+           L180 245
+           L191 240
+           L202 275
+           Q210 330 218 390 Z"/>
+
+      <!-- LEAVES: IN FRONT OF TRUNK -->
+
+      <g id="leaves"></g>
+
+    </svg>
+
+  </div>
+
+  <div class="ground"></div>
+
+  <div class="anniversary hidden" id="anniversary">
+
+    <div class="anniversary-heart">♥</div>
+
+    <h2>Happy 1st Monthversary!</h2>
+
+    <p>One month, countless little memories.</p>
+
+    <div class="timer">
+
+      <div class="time-box">
+        <strong id="days">00</strong>
+        <small>DAYS</small>
+      </div>
+
+      <div class="time-box">
+        <strong id="hours">00</strong>
+        <small>HOURS</small>
+      </div>
+
+      <div class="time-box">
+        <strong id="minutes">00</strong>
+        <small>MINUTES</small>
+      </div>
+
+      <div class="time-box">
+        <strong id="seconds">00</strong>
+        <small>SECONDS</small>
+      </div>
+
+    </div>
+
+    <button onclick="showLetter()">
+      Read My Letter ♥
+    </button>
+
+  </div>
+
+</section>
+
+
+<!-- PAGE 3: LETTER -->
+
+<section class="screen hidden" id="letterPage">
+
+  <div class="subtitle">A LETTER FOR YOU</div>
+
+  <h1>Dear, My Love</h1>
+
+  <div class="letter-card">
+
+    <h2>To My Favorite Person ♡</h2>
+
+    <p>
+Happy first monthversary!
+
+One month might seem like a short time,
+but every little moment with you
+has become something worth keeping.
+
+Thank you for being part of my days,
+for every laugh, every conversation,
+and every little thing that makes
+this journey special.
+
+I hope this is only the beginning
+of many more months together.
+
+Here's to us, and to all the memories
+we haven't made yet.
+
+I love you. ♥
+    </p>
+
+    <div class="signature">
+      With love, always ♡
+    </div>
+
+  </div>
+
+  <button onclick="showMemories()">
+    One More Thing ♥
+  </button>
+
+</section>
+
+
+<!-- PAGE 4: MEMORIES -->
+
+<section class="screen hidden" id="memoryPage">
+
+  <div class="subtitle">LITTLE PIECES OF US</div>
+
+  <h1>Our Memories</h1>
+
+  <p>Tap each little card to open it.</p>
+
+  <div class="memory-cards">
+
+    <div class="memory" onclick="openMemory(0)">
+      <span>♥</span>
+      <small>Our Beginning</small>
+    </div>
+
+    <div class="memory" onclick="openMemory(1)">
+      <span>🌷</span>
+      <small>Little Moments</small>
+    </div>
+
+    <div class="memory" onclick="openMemory(2)">
+      <span>♡</span>
+      <small>My Favorite</small>
+    </div>
+
+    <div class="memory" onclick="openMemory(3)">
+      <span>🌸</span>
+      <small>Our Future</small>
+    </div>
+
+  </div>
+
+  <div class="letter-card hidden" id="memoryDetail">
+    <h2 id="memoryTitle"></h2>
+    <p id="memoryDescription"></p>
+  </div>
+
+  <footer>
+    Made with love, just for you ♥
+  </footer>
+
+</section>
+
+
 <script>
-const group=document.getElementById('leaves');
-const colors=['#f34f9b','#ff83b6','#e83d8c','#ffb2cf','#d94c9d','#ffcfdf','#f6a0c5'];
-// Heart-shaped canopy made from small heart leaves.
-const pts=[];
-for(let i=0;i<145;i++){
- const t=Math.random()*Math.PI*2, r=Math.sqrt(Math.random());
- const x=16*Math.pow(Math.sin(t),3)*r;
- const y=-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))*r;
- pts.push({x:260+x*6.4,y:125+y*5.4});
+
+/* =================================
+   CUSTOMIZATION
+================================= */
+
+// Ganti dengan tanggal mulai hubungan kalian.
+const START_DATE = "2026-11-27";
+
+const leafColors = [
+  "#ed718c",
+  "#f28fa5",
+  "#f6a7b4",
+  "#ffc1ad",
+  "#ffd09c",
+  "#e85c76",
+  "#f4b8ca",
+  "#ff9d9c"
+];
+
+
+/* =================================
+   NAVIGATION
+================================= */
+
+function changePage(id) {
+
+  document.querySelectorAll(".screen")
+    .forEach(page => page.classList.add("hidden"));
+
+  document.getElementById(id)
+    .classList.remove("hidden");
+
+  window.scrollTo(0, 0);
+
 }
-pts.forEach((p,i)=>{
- const h=document.createElementNS('http://www.w3.org/2000/svg','text');
- h.setAttribute('x',p.x);h.setAttribute('y',p.y);h.setAttribute('text-anchor','middle');
- h.setAttribute('font-size',10+Math.random()*8);h.setAttribute('fill',colors[i%colors.length]);
- h.setAttribute('class','leaf');h.style.animationDelay=(2.1+i*.012)+'s';h.textContent='♥';group.appendChild(h);
-});
-const start=new Date(2026,10,27,0,0,0);
-function tick(){
- const now=new Date();let months=(now.getFullYear()-start.getFullYear())*12+now.getMonth()-start.getMonth();
- const anniversary=new Date(start.getFullYear(),start.getMonth()+months,start.getDate());
- if(now<anniversary)months--;
- const last=new Date(start.getFullYear(),start.getMonth()+Math.max(0,months),start.getDate());
- const days=Math.max(0,Math.floor((now-last)/86400000));
- document.getElementById('time').textContent=months>=1?months+' MONTH'+(months===1?'':'S')+' ♡':days+' DAYS ♡';
- document.getElementById('since').textContent='Since 27 November 2026';
+
+
+/* =================================
+   HEART TREE
+================================= */
+
+const svgNS = "http://www.w3.org/2000/svg";
+
+// Area kanopi berbentuk hati besar.
+
+function insideHeart(x, y) {
+
+  const px = (x - 200) / 118;
+  const py = (175 - y) / 100;
+
+  return (
+    Math.pow(px * px + py * py - 1, 3)
+    - px * px * py * py * py
+  ) <= 0;
+
 }
-tick();setInterval(tick,60000);
+
+
+// Bentuk SATU daun hati.
+
+function makeLeaf(x, y, color, delay, size, angle) {
+
+  const leaf = document.createElementNS(
+    svgNS, "path"
+  );
+
+  leaf.setAttribute(
+    "d",
+    "M0 7 C-13 -1 -14 -12 -7 -16 C-2 -19 1 -13 2 -10 C8 -20 19 -13 16 -5 C14 1 6 6 0 7 Z"
+  );
+
+  // Posisi tiap daun dipertahankan oleh SVG.
+  // Tidak dianimasikan dengan CSS transform.
+
+  leaf.setAttribute(
+    "transform",
+    `translate(${x} ${y}) rotate(${angle}) scale(${size})`
+  );
+
+  leaf.setAttribute("fill", color);
+  leaf.setAttribute("stroke", "#ffffff70");
+  leaf.setAttribute("stroke-width", "0.8");
+  leaf.setAttribute("class", "leaf");
+
+  leaf.style.animationDelay = delay + "s";
+
+  return leaf;
+
+}
+
+
+// Buat ratusan daun memenuhi kanopi.
+
+function createTree() {
+
+  const group = document.getElementById("leaves");
+
+  group.innerHTML = "";
+
+  const points = [];
+
+  // GRID RAPAT: daun tidak hanya satu titik.
+
+  for (let y = 60; y <= 290; y += 7) {
+
+    for (let x = 65; x <= 335; x += 7) {
+
+      if (insideHeart(x, y)) {
+
+        points.push({
+          x: x + (Math.random() - 0.5) * 4,
+          y: y + (Math.random() - 0.5) * 4
+        });
+
+      }
+
+    }
+
+  }
+
+  // Tambahan daun agar kanopi lebih padat.
+
+  for (let i = 0; i < 160; i++) {
+
+    const x = 85 + Math.random() * 230;
+    const y = 80 + Math.random() * 195;
+
+    if (insideHeart(x, y)) {
+      points.push({x, y});
+    }
+
+  }
+
+  // Acak urutan kemunculan daun.
+
+  points.sort(() => Math.random() - 0.5);
+
+  points.forEach((point, index) => {
+
+    const color =
+      leafColors[
+        Math.floor(Math.random() * leafColors.length)
+      ];
+
+    const size = 0.48 + Math.random() * 0.20;
+
+    const angle = Math.random() * 50 - 25;
+
+    const leaf = makeLeaf(
+      point.x,
+      point.y,
+      color,
+      index * 0.002,
+      size,
+      angle
+    );
+
+    group.appendChild(leaf);
+
+  });
+
+}
+
+
+/* =================================
+   TREE ANIMATION
+================================= */
+
+function startTree() {
+
+  changePage("treePage");
+
+  document.getElementById("anniversary")
+    .classList.add("hidden");
+
+  createTree();
+
+  setTimeout(() => {
+
+    document.getElementById("anniversary")
+      .classList.remove("hidden");
+
+  }, 3500);
+
+}
+
+
+/* =================================
+   TIMER
+================================= */
+
+function updateTimer() {
+
+  const start = new Date(START_DATE + "T00:00:00");
+  const now = new Date();
+
+  if (isNaN(start.getTime())) return;
+
+  const difference = now - start;
+
+  if (difference < 0) return;
+
+  const days = Math.floor(difference / 86400000);
+  const hours = Math.floor(difference % 86400000 / 3600000);
+  const minutes = Math.floor(difference % 3600000 / 60000);
+  const seconds = Math.floor(difference % 60000 / 1000);
+
+  document.getElementById("days").textContent =
+    String(days).padStart(2, "0");
+
+  document.getElementById("hours").textContent =
+    String(hours).padStart(2, "0");
+
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2, "0");
+
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2, "0");
+
+}
+
+updateTimer();
+setInterval(updateTimer, 1000);
+
+
+/* =================================
+   LETTER
+================================= */
+
+function showLetter() {
+  changePage("letterPage");
+}
+
+
+/* =================================
+   MEMORIES
+================================= */
+
+function showMemories() {
+  changePage("memoryPage");
+}
+
+const memories = [
+
+  {
+    title: "Our Beginning ♥",
+    description:
+      "Every beautiful story has a beginning. And ours is one I want to keep."
+  },
+
+  {
+    title: "Little Moments 🌷",
+    description:
+      "It's the little things that make ordinary days feel special."
+  },
+
+  {
+    title: "My Favorite Person ♡",
+    description:
+      "Among all the people in this world, I'm grateful our paths crossed."
+  },
+
+  {
+    title: "Our Future 🌸",
+    description:
+      "One month down, and hopefully many more beautiful chapters ahead."
+  }
+
+];
+
+function openMemory(index) {
+
+  const memory = memories[index];
+
+  document.getElementById("memoryTitle").textContent =
+    memory.title;
+
+  document.getElementById("memoryDescription").textContent =
+    memory.description;
+
+  document.getElementById("memoryDetail")
+    .classList.remove("hidden");
+
+}
+
 </script>
-</body></html>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our First Monthversary ♥</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  color: #985866;
+  overflow-x: hidden;
+  background: #ffe5df;
+}
+
+.screen {
+  min-height: 100svh;
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    radial-gradient(circle at 15% 15%, #fff5ec, transparent 40%),
+    radial-gradient(circle at 85% 85%, #ffc9c9, transparent 40%),
+    linear-gradient(145deg, #ffe5eb, #ffddc9, #fff0e5);
+}
+
+.hidden { display: none !important; }
+
+.subtitle {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #b97983;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: clamp(30px, 8vw, 45px);
+  color: #c65370;
+  margin-bottom: 12px;
+}
+
+p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 13px 27px;
+  margin-top: 23px;
+  background: linear-gradient(120deg, #ed8097, #e8a18e);
+  color: white;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px #d47b8940;
+}
+
+/* INTRO */
+
+.intro-heart {
+  font-size: 75px;
+  color: #e84e69;
+  margin: 25px;
+  animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.17); }
+}
+
+/* LOVE TREE */
+
+.tree-area {
+  width: min(96vw, 440px);
+  height: 390px;
+  margin: 10px auto 0;
+}
+
+#tree {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.tree-trunk {
+  fill: #956044;
+}
+
+.branches {
+  fill: none;
+  stroke: #956044;
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+
+/* IMPORTANT:
+   Animation only changes opacity.
+   SVG transform positions remain intact.
+*/
+
+.leaf {
+  opacity: 0;
+  animation: leafAppear .65s ease-out forwards;
+}
+
+@keyframes leafAppear {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.ground {
+  width: 85%;
+  height: 2px;
+  background: #c18c87;
+  margin: -5px auto 0;
+}
+
+/* ANNIVERSARY */
+
+.anniversary {
+  margin-top: 20px;
+  animation: fadeUp 1s ease;
+}
+
+.anniversary-heart {
+  font-size: 42px;
+  color: #e84e69;
+}
+
+.anniversary h2 {
+  color: #c65370;
+  font-size: 23px;
+  margin: 10px 0;
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.time-box {
+  min-width: 65px;
+  padding: 12px 8px;
+  background: #fff8f2;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #b96d7020;
+}
+
+.time-box strong {
+  display: block;
+  font-size: 22px;
+  color: #d35e72;
+}
+
+.time-box small {
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+/* LETTER */
+
+.letter-card {
+  width: min(100%, 390px);
+  background: #fff9f3;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px #b76c7133;
+  text-align: left;
+  margin-top: 20px;
+}
+
+.letter-card h2 {
+  text-align: center;
+  color: #c65370;
+  margin-bottom: 18px;
+}
+
+.letter-card p {
+  color: #885b65;
+  white-space: pre-line;
+  font-size: 14px;
+}
+
+.signature {
+  text-align: right;
+  margin-top: 20px;
+  color: #c65370;
+  font-style: italic;
+}
+
+/* MEMORIES */
+
+.memory-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+  width: min(100%, 390px);
+  margin-top: 25px;
+}
+
+.memory {
+  min-height: 120px;
+  border-radius: 16px;
+  background: #fff7f1;
+  box-shadow: 0 5px 15px #b96d7022;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  padding: 15px 8px;
+}
+
+.memory span { font-size: 32px; }
+
+.memory small {
+  margin-top: 9px;
+  color: #a55e68;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 11px;
+  color: #b47b7c;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1: INTRO -->
+
+<section class="screen" id="intro">
+
+  <div class="subtitle">A LITTLE GIFT FOR YOU</div>
+
+  <div class="intro-heart">♥</div>
+
+  <h1>For You</h1>
+
+  <p>
+    Something special is growing,<br>
+    just like our little story.
+  </p>
+
+  <button onclick="startTree()">
+    Open Your Gift ♥
+  </button>
+
+</section>
+
+
+<!-- PAGE 2: LOVE TREE -->
+
+<section class="screen hidden" id="treePage">
+
+  <div class="subtitle">GROWING WITH LOVE</div>
+
+  <h1>Our Little Tree</h1>
+
+  <p>Every little leaf holds a piece of our story.</p>
+
+  <div class="tree-area">
+
+    <svg id="tree"
+      viewBox="0 0 400 390"
+      xmlns="http://www.w3.org/2000/svg">
+
+      <!-- TRUNK: BEHIND ALL LEAVES -->
+
+      <g class="branches">
+        <path d="M200 355 Q195 300 200 260"/>
+        <path d="M198 310 L125 230"/>
+        <path d="M202 305 L275 225"/>
+        <path d="M197 285 L155 195"/>
+        <path d="M203 285 L245 195"/>
+        <path d="M198 330 L175 285"/>
+        <path d="M203 330 L230 280"/>
+      </g>
+
+      <path class="tree-trunk"
+        d="M184 390
+           Q195 325 190 275
+           L180 245
+           L191 240
+           L202 275
+           Q210 330 218 390 Z"/>
+
+      <!-- LEAVES: IN FRONT OF TRUNK -->
+
+      <g id="leaves"></g>
+
+    </svg>
+
+  </div>
+
+  <div class="ground"></div>
+
+  <div class="anniversary hidden" id="anniversary">
+
+    <div class="anniversary-heart">♥</div>
+
+    <h2>Happy 1st Monthversary!</h2>
+
+    <p>One month, countless little memories.</p>
+
+    <div class="timer">
+
+      <div class="time-box">
+        <strong id="days">00</strong>
+        <small>DAYS</small>
+      </div>
+
+      <div class="time-box">
+        <strong id="hours">00</strong>
+        <small>HOURS</small>
+      </div>
+
+      <div class="time-box">
+        <strong id="minutes">00</strong>
+        <small>MINUTES</small>
+      </div>
+
+      <div class="time-box">
+        <strong id="seconds">00</strong>
+        <small>SECONDS</small>
+      </div>
+
+    </div>
+
+    <button onclick="showLetter()">
+      Read My Letter ♥
+    </button>
+
+  </div>
+
+</section>
+
+
+<!-- PAGE 3: LETTER -->
+
+<section class="screen hidden" id="letterPage">
+
+  <div class="subtitle">A LETTER FOR YOU</div>
+
+  <h1>Dear, My Love</h1>
+
+  <div class="letter-card">
+
+    <h2>To My Favorite Person ♡</h2>
+
+    <p>
+Happy first monthversary!
+
+One month might seem like a short time,
+but every little moment with you
+has become something worth keeping.
+
+Thank you for being part of my days,
+for every laugh, every conversation,
+and every little thing that makes
+this journey special.
+
+I hope this is only the beginning
+of many more months together.
+
+Here's to us, and to all the memories
+we haven't made yet.
+
+I love you. ♥
+    </p>
+
+    <div class="signature">
+      With love, always ♡
+    </div>
+
+  </div>
+
+  <button onclick="showMemories()">
+    One More Thing ♥
+  </button>
+
+</section>
+
+
+<!-- PAGE 4: MEMORIES -->
+
+<section class="screen hidden" id="memoryPage">
+
+  <div class="subtitle">LITTLE PIECES OF US</div>
+
+  <h1>Our Memories</h1>
+
+  <p>Tap each little card to open it.</p>
+
+  <div class="memory-cards">
+
+    <div class="memory" onclick="openMemory(0)">
+      <span>♥</span>
+      <small>Our Beginning</small>
+    </div>
+
+    <div class="memory" onclick="openMemory(1)">
+      <span>🌷</span>
+      <small>Little Moments</small>
+    </div>
+
+    <div class="memory" onclick="openMemory(2)">
+      <span>♡</span>
+      <small>My Favorite</small>
+    </div>
+
+    <div class="memory" onclick="openMemory(3)">
+      <span>🌸</span>
+      <small>Our Future</small>
+    </div>
+
+  </div>
+
+  <div class="letter-card hidden" id="memoryDetail">
+    <h2 id="memoryTitle"></h2>
+    <p id="memoryDescription"></p>
+  </div>
+
+  <footer>
+    Made with love, just for you ♥
+  </footer>
+
+</section>
+
+
+<script>
+
+/* =================================
+   CUSTOMIZATION
+================================= */
+
+// Ganti dengan tanggal mulai hubungan kalian.
+const START_DATE = "2026-11-26";
+
+const leafColors = [
+  "#ed718c",
+  "#f28fa5",
+  "#f6a7b4",
+  "#ffc1ad",
+  "#ffd09c",
+  "#e85c76",
+  "#f4b8ca",
+  "#ff9d9c"
+];
+
+
+/* =================================
+   NAVIGATION
+================================= */
+
+function changePage(id) {
+
+  document.querySelectorAll(".screen")
+    .forEach(page => page.classList.add("hidden"));
+
+  document.getElementById(id)
+    .classList.remove("hidden");
+
+  window.scrollTo(0, 0);
+
+}
+
+
+/* =================================
+   HEART TREE
+================================= */
+
+const svgNS = "http://www.w3.org/2000/svg";
+
+// Area kanopi berbentuk hati besar.
+
+function insideHeart(x, y) {
+
+  const px = (x - 200) / 118;
+  const py = (175 - y) / 100;
+
+  return (
+    Math.pow(px * px + py * py - 1, 3)
+    - px * px * py * py * py
+  ) <= 0;
+
+}
+
+
+// Bentuk SATU daun hati.
+
+function makeLeaf(x, y, color, delay, size, angle) {
+
+  const leaf = document.createElementNS(
+    svgNS, "path"
+  );
+
+  leaf.setAttribute(
+    "d",
+    "M0 7 C-13 -1 -14 -12 -7 -16 C-2 -19 1 -13 2 -10 C8 -20 19 -13 16 -5 C14 1 6 6 0 7 Z"
+  );
+
+  // Posisi tiap daun dipertahankan oleh SVG.
+  // Tidak dianimasikan dengan CSS transform.
+
+  leaf.setAttribute(
+    "transform",
+    `translate(${x} ${y}) rotate(${angle}) scale(${size})`
+  );
+
+  leaf.setAttribute("fill", color);
+  leaf.setAttribute("stroke", "#ffffff70");
+  leaf.setAttribute("stroke-width", "0.8");
+  leaf.setAttribute("class", "leaf");
+
+  leaf.style.animationDelay = delay + "s";
+
+  return leaf;
+
+}
+
+
+// Buat ratusan daun memenuhi kanopi.
+
+function createTree() {
+
+  const group = document.getElementById("leaves");
+
+  group.innerHTML = "";
+
+  const points = [];
+
+  // GRID RAPAT: daun tidak hanya satu titik.
+
+  for (let y = 60; y <= 290; y += 7) {
+
+    for (let x = 65; x <= 335; x += 7) {
+
+      if (insideHeart(x, y)) {
+
+        points.push({
+          x: x + (Math.random() - 0.5) * 4,
+          y: y + (Math.random() - 0.5) * 4
+        });
+
+      }
+
+    }
+
+  }
+
+  // Tambahan daun agar kanopi lebih padat.
+
+  for (let i = 0; i < 160; i++) {
+
+    const x = 85 + Math.random() * 230;
+    const y = 80 + Math.random() * 195;
+
+    if (insideHeart(x, y)) {
+      points.push({x, y});
+    }
+
+  }
+
+  // Acak urutan kemunculan daun.
+
+  points.sort(() => Math.random() - 0.5);
+
+  points.forEach((point, index) => {
+
+    const color =
+      leafColors[
+        Math.floor(Math.random() * leafColors.length)
+      ];
+
+    const size = 0.48 + Math.random() * 0.20;
+
+    const angle = Math.random() * 50 - 25;
+
+    const leaf = makeLeaf(
+      point.x,
+      point.y,
+      color,
+      index * 0.002,
+      size,
+      angle
+    );
+
+    group.appendChild(leaf);
+
+  });
+
+}
+
+
+/* =================================
+   TREE ANIMATION
+================================= */
+
+function startTree() {
+
+  changePage("treePage");
+
+  document.getElementById("anniversary")
+    .classList.add("hidden");
+
+  createTree();
+
+  setTimeout(() => {
+
+    document.getElementById("anniversary")
+      .classList.remove("hidden");
+
+  }, 3500);
+
+}
+
+
+/* =================================
+   TIMER
+================================= */
+
+function updateTimer() {
+
+  const start = new Date(START_DATE + "T00:00:00");
+  const now = new Date();
+
+  if (isNaN(start.getTime())) return;
+
+  const difference = now - start;
+
+  if (difference < 0) return;
+
+  const days = Math.floor(difference / 86400000);
+  const hours = Math.floor(difference % 86400000 / 3600000);
+  const minutes = Math.floor(difference % 3600000 / 60000);
+  const seconds = Math.floor(difference % 60000 / 1000);
+
+  document.getElementById("days").textContent =
+    String(days).padStart(2, "0");
+
+  document.getElementById("hours").textContent =
+    String(hours).padStart(2, "0");
+
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2, "0");
+
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2, "0");
+
+}
+
+updateTimer();
+setInterval(updateTimer, 1000);
+
+
+/* =================================
+   LETTER
+================================= */
+
+function showLetter() {
+  changePage("letterPage");
+}
+
+
+/* =================================
+   MEMORIES
+================================= */
+
+function showMemories() {
+  changePage("memoryPage");
+}
+
+const memories = [
+
+  {
+    title: "Our Beginning ♥",
+    description:
+      "Every beautiful story has a beginning. And ours is one I want to keep."
+  },
+
+  {
+    title: "Little Moments 🌷",
+    description:
+      "It's the little things that make ordinary days feel special."
+  },
+
+  {
+    title: "My Favorite Person ♡",
+    description:
+      "Among all the people in this world, I'm grateful our paths crossed."
+  },
+
+  {
+    title: "Our Future 🌸",
+    description:
+      "One month down, and hopefully many more beautiful chapters ahead."
+  }
+
+];
+
+function openMemory(index) {
+
+  const memory = memories[index];
+
+  document.getElementById("memoryTitle").textContent =
+    memory.title;
+
+  document.getElementById("memoryDescription").textContent =
+    memory.description;
+
+  document.getElementById("memoryDetail")
+    .classList.remove("hidden");
+
+}
+
+</script>
+
+</body>
+</html>
